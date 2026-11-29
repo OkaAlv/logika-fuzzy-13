@@ -1,0 +1,17 @@
+model,insiden_diubah,variabel,nilai_awal,skor_awal,skor_min,skor_maks,membalik,nilai_balik,perubahan,seri_pada,perubahan_seri
+mamdani,H,x1,90.0,89.17,89.17,89.17,False,,,,
+mamdani,H,x2,80.0,89.17,30.00,89.17,True,55.0,-25.0,,
+mamdani,H,x3,15.0,89.17,50.00,89.17,True,37.0,22.0,,
+mamdani,H,x4,0.0,89.17,79.52,89.17,False,,,,
+mamdani,A,x1,18.0,77.66,70.85,79.23,False,,,,
+mamdani,A,x2,42.0,77.66,22.36,89.17,False,,,70.0,28.0
+mamdani,A,x3,2.0,77.66,31.84,77.66,False,,,,
+mamdani,A,x4,0.0,77.66,60.69,77.66,False,,,,
+sugeno,H,x1,90.0,90.00,90.00,90.00,False,,,,
+sugeno,H,x2,80.0,90.00,30.00,90.00,True,49.0,-31.0,50.0,-30.0
+sugeno,H,x3,15.0,90.00,50.00,90.00,True,38.0,23.0,,
+sugeno,H,x4,0.0,90.00,83.33,90.00,False,,,,
+sugeno,D,x1,35.0,80.00,80.00,83.33,False,,,,
+sugeno,D,x2,55.0,80.00,30.00,90.00,False,,,70.0,15.0
+sugeno,D,x3,10.0,80.00,40.00,80.00,False,,,,
+sugeno,D,x4,5.0,80.00,66.07,80.00,False,,,,

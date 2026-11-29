@@ -1,0 +1,9 @@
+ID,layanan,skor_mamdani,peringkat_mamdani,skor_sugeno,peringkat_sugeno
+A,CBT gagal mengirim jawaban,77.66,2,78.89,4
+B,Sistem akademik gagal menyimpan KRS,43.65,6,38.26,6
+C,LMS gagal membuka materi,19.39,7,14.00,7
+D,CBT gagal memuat soal,77.41,3,80.00,2
+E,Sistem akademik gagal memvalidasi registrasi,61.64,5,61.35,5
+F,LMS gagal mengunggah tugas akhir,75.28,4,79.52,3
+G,Portal akademik gagal menampilkan jadwal,10.83,8,10.00,8
+H,CBT gagal melakukan autentikasi,89.17,1,90.00,1
